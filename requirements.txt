@@ -1,0 +1,5 @@
+pyrogram==2.0.41
+tgcrypto==1.4.2
+Flask==2.2.5
+pytz==2024.1
+requests==2.31.0
